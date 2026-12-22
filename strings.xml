@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Mira</string>
+    <string name="app_name_bn">মিরা</string>
+    <string name="accessibility_service_label">Mira Gemini Connector</string>
+    <string name="accessibility_service_description">Allows Gemini (via Mira) to read visible non-sensitive screen labels, tap requested buttons, scroll, and perform Back/Home navigation when you ask. Password fields and banking apps are blocked.</string>
+    <string name="notif_channel_name">Mira Background Agent</string>
+    <string name="notif_channel_desc">Shows Mira status while waiting for your wake word or executing Gemini phone tools.</string>
+</resources>
