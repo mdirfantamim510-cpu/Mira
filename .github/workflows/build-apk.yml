@@ -18,9 +18,6 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
@@ -33,7 +30,7 @@ jobs:
           elif [ -f "MiraConnector/settings.gradle.kts" ]; then
             cd MiraConnector && gradle :app:assembleDebug --no-daemon --stacktrace
           else
-            echo "ERROR: settings.gradle.kts not found! Current folder contents:"
+            echo "ERROR: settings.gradle.kts not found!"
             find . -maxdepth 3 -not -path '*/.git/*'
             exit 1
           fi
