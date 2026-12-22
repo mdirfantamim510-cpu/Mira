@@ -26,9 +26,9 @@ jobs:
       - name: Build Debug APK
         run: |
           if [ -f "settings.gradle.kts" ]; then
-            gradle :app:assembleDebug --no-daemon --stacktrace
+            gradle assembleDebug --no-daemon --stacktrace
           elif [ -f "MiraConnector/settings.gradle.kts" ]; then
-            cd MiraConnector && gradle :app:assembleDebug --no-daemon --stacktrace
+            cd MiraConnector && gradle assembleDebug --no-daemon --stacktrace
           else
             echo "ERROR: settings.gradle.kts not found!"
             find . -maxdepth 3 -not -path '*/.git/*'
